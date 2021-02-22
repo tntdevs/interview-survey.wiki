@@ -9,3 +9,5 @@
 ***
 
 _Here is how it should look like after manipulations:_
+
+![Exercise 1 result](https://github.com/tntdevs/interview-survey/raw/master/img/ex-1.jpg)
