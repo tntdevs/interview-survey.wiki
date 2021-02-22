@@ -7,11 +7,11 @@
     * AngularJS
     * Bootstrap
 
-2. What is the width of a container with 100px of width and 5px of padding?
+2. What is the width of a container with `100px` of width and `5px` of padding?
 
 3. How to apply a click event to all paragraphs except for the last?
 
-4. Why does the alert show "Jack" first and then undefined?
+4. Why does the alert show **"Jack"** first and then undefined?
 
     ```javascript
     function identity() {
