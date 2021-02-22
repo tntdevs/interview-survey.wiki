@@ -12,6 +12,6 @@ Append over the first section a dynamic list of links based on the left ANAV fil
 ***
 
 <figure>
-    <img src="https://github.com/tntdevs/interview-survey/raw/master/img/ex-3-1.jpg" height="120">
+    <img src="https://github.com/tntdevs/interview-survey/raw/master/img/ex-3-1.jpg">
     <p><em>How the filters should look like after the user clicks on the links that you've created (e.g: screen size)</em></p>
 </figure>
